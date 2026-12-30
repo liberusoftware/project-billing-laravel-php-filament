@@ -11379,11 +11379,11 @@
         },
         {
             "name": "liberusoftware/payment-core",
-            "version": "2.1.0",
+            "version": "2.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-payment-core.git",
-                "reference": "a98f3a3eddc494f6675ebb5773a234d0cddba63b"
+                "reference": "551217e39d16b90f885fa51e8197062b01acf75f"
             },
             "require": {
                 "illuminate/database": "^13.0",
@@ -11421,7 +11421,7 @@
                 "MIT"
             ],
             "description": "Provider-neutral payment processing: gateway configuration and availability, an idempotent payment ledger, and verified webhook processing across registered payment adapters.",
-            "time": "2026-12-30T05:38:24+00:00"
+            "time": "2026-12-30T06:11:39+00:00"
         },
         {
             "name": "liberusoftware/payment-gocardless",
