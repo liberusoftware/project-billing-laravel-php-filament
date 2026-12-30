@@ -697,35 +697,35 @@
   },
   "liberusoftware/module-billing-subscriptions": {
     "path": "modules/module-billing-subscriptions",
-    "reference": "0d8e4047e31b250f08da6e3b76a84c8915279ba9",
+    "reference": "d3bcc96d394874333f91c88afeb097a1a39d6d4d",
     "repository": "https://github.com/liberusoftware/module-billing-subscriptions",
-    "source_signature": "8de074589d161dc55228560c103f9f2dfb84e2f67be41629f0d3cfb2853be0c7",
-    "source_tree": "ccc0c8b39f0cdbb1672d8f6b286e0133f3702d9d",
-    "version": "0.1.1"
+    "source_signature": "3fbf4e57eb473cf0cb8c95bc0e53e93293d9e3032e7a092b9880a941d09ddc91",
+    "source_tree": "7860e1be4b8262f9a98884b68f231d93a26ca348",
+    "version": "0.2.0"
   },
   "liberusoftware/module-billing-subscriptions-api": {
     "path": "modules/module-billing-subscriptions-api",
-    "reference": "1193e4404797404d1de73c1b322bf406a4cee72d",
+    "reference": "848b7f4047a90c8991769186cdad57d9e2182606",
     "repository": "https://github.com/liberusoftware/module-billing-subscriptions-api",
-    "source_signature": "9c01ee194527dae01e1365ec2b08af1b9db72bd239a9154f2ded4e0b7a52b4ef",
-    "source_tree": "c0b67c40551c02123ea2a4a14886aaae44332957",
-    "version": "0.1.1"
+    "source_signature": "a5be661fd593d50c9d4a3015aff32414a84bdefab21ab9b73c5410465cf94406",
+    "source_tree": "59664c9ed1857d5cfbb1d55fba8e827e88792e32",
+    "version": "0.1.2"
   },
   "liberusoftware/module-billing-subscriptions-filament": {
     "path": "modules/module-billing-subscriptions-filament",
-    "reference": "ec07d70b5fe1fe592227d2735dc6ade75963d903",
+    "reference": "4268423aae9e403fcafdd2339f7c80ae212d5155",
     "repository": "https://github.com/liberusoftware/module-billing-subscriptions-filament",
-    "source_signature": "d89812e37cc29da3f276be3b75ad9efef0580f17ab16b9c6561ec96ffe88c019",
-    "source_tree": "d89092c0422f7bf227b858cd87e42573da15acb6",
-    "version": "0.1.2"
+    "source_signature": "c24bf698220492464d8b49ec3b75de543815655af9e6d4827187a4743a445393",
+    "source_tree": "4d4697bec3b69ccd6cc91e47fb3121849ffe6fef",
+    "version": "0.1.3"
   },
   "liberusoftware/module-billing-subscriptions-livewire": {
     "path": "modules/module-billing-subscriptions-livewire",
-    "reference": "d2aec6dded439c7360fe51d8e3e9848b4efa9277",
+    "reference": "4f3d488cc592a5037ca96c578bd28c3304d3d91f",
     "repository": "https://github.com/liberusoftware/module-billing-subscriptions-livewire",
-    "source_signature": "e56664a4cd1d2610162d68a538920bb3c1ae212120b930bdccefffcf63a9ac1d",
-    "source_tree": "52bc8924a9672349e597255f232c816ee438852b",
-    "version": "0.1.1"
+    "source_signature": "e8f5637575d8906d2427e86b9bd8ea6a4c9f079bbfe4a735f521df6178f20495",
+    "source_tree": "1b6f16cc13693ec10387ffffb233b4317e5ef922",
+    "version": "0.1.2"
   },
   "liberusoftware/module-billing-usage": {
     "path": "modules/module-billing-usage",
