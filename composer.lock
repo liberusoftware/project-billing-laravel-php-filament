@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "095a487ce4d0bcc8b2227c891a86987c",
+    "content-hash": "cd3dbbdb37a0cd8b90bef1d81d30de85",
     "packages": [
         {
             "name": "anourvalar/eloquent-serialize",
@@ -9231,8 +9231,7 @@
                 "issues": "https://github.com/liberusoftware/module-billing-payments/issues",
                 "source": "https://github.com/liberusoftware/module-billing-payments/tree/v0.1.2"
             },
-            "time": "2026-12-30T05:11:45+00:00",
-            "published-time": "2026-12-30T05:11:50+00:00"
+            "time": "2026-12-30T05:11:45+00:00"
         },
         {
             "name": "liberusoftware/module-billing-payments-api",
@@ -9920,8 +9919,7 @@
                 "issues": "https://github.com/liberusoftware/module-billing-subscriptions/issues",
                 "source": "https://github.com/liberusoftware/module-billing-subscriptions/tree/v0.2.0"
             },
-            "time": "2026-12-30T07:09:06+00:00",
-            "published-time": "2026-12-30T07:09:12+00:00"
+            "time": "2026-12-30T07:09:06+00:00"
         },
         {
             "name": "liberusoftware/module-billing-subscriptions-api",
@@ -9966,8 +9964,7 @@
                 "issues": "https://github.com/liberusoftware/module-billing-subscriptions-api/issues",
                 "source": "https://github.com/liberusoftware/module-billing-subscriptions-api/tree/v0.1.2"
             },
-            "time": "2026-12-30T07:09:10+00:00",
-            "published-time": "2026-12-30T07:09:15+00:00"
+            "time": "2026-12-30T07:09:10+00:00"
         },
         {
             "name": "liberusoftware/module-billing-subscriptions-filament",
@@ -10009,8 +10006,7 @@
                 "issues": "https://github.com/liberusoftware/module-billing-subscriptions-filament/issues",
                 "source": "https://github.com/liberusoftware/module-billing-subscriptions-filament/tree/v0.1.3"
             },
-            "time": "2026-12-30T07:09:14+00:00",
-            "published-time": "2026-12-30T07:09:19+00:00"
+            "time": "2026-12-30T07:09:14+00:00"
         },
         {
             "name": "liberusoftware/module-billing-subscriptions-livewire",
@@ -10052,8 +10048,7 @@
                 "issues": "https://github.com/liberusoftware/module-billing-subscriptions-livewire/issues",
                 "source": "https://github.com/liberusoftware/module-billing-subscriptions-livewire/tree/v0.1.2"
             },
-            "time": "2026-12-30T07:09:18+00:00",
-            "published-time": "2026-12-30T07:09:22+00:00"
+            "time": "2026-12-30T07:09:18+00:00"
         },
         {
             "name": "liberusoftware/module-billing-usage",
@@ -13953,20 +13948,20 @@
         },
         {
             "name": "php-http/discovery",
-            "version": "1.21.0",
+            "version": "1.22.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-http/discovery.git",
-                "reference": "ada129ac8a187eadcd9ebaaa48ff6f989bd179f6"
+                "reference": "8fdd81fe05de32d28b33391771124a6080f6b8ce"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-http/discovery/zipball/ada129ac8a187eadcd9ebaaa48ff6f989bd179f6",
-                "reference": "ada129ac8a187eadcd9ebaaa48ff6f989bd179f6",
+                "url": "https://api.github.com/repos/php-http/discovery/zipball/8fdd81fe05de32d28b33391771124a6080f6b8ce",
+                "reference": "8fdd81fe05de32d28b33391771124a6080f6b8ce",
                 "shasum": ""
             },
             "require": {
-                "composer-plugin-api": "^1.0|^2.0",
+                "composer-plugin-api": "^1.0 || ^2.2",
                 "php": "^7.1 || ^8.0"
             },
             "conflict": {
@@ -13981,11 +13976,9 @@
                 "psr/http-message-implementation": "*"
             },
             "require-dev": {
-                "composer/composer": "^1.0.2|^2.0",
+                "composer/composer": "^2.2.27",
                 "php-http/httplug": "^1.0 || ^2.0",
                 "php-http/message-factory": "^1.0",
-                "phpspec/phpspec": "^5.1 || ^6.1 || ^7.3 || ^8.0",
-                "sebastian/comparator": "^3.0.5 || ^4.0.8",
                 "symfony/phpunit-bridge": "^6.4.4 || ^7.0.1 || ^8.0"
             },
             "type": "composer-plugin",
@@ -14025,26 +14018,26 @@
             ],
             "support": {
                 "issues": "https://github.com/php-http/discovery/issues",
-                "source": "https://github.com/php-http/discovery/tree/1.21.0"
+                "source": "https://github.com/php-http/discovery/tree/1.22.0"
             },
-            "time": "2026-11-29T13:21:59+00:00"
+            "time": "2026-12-22T15:19:57+00:00"
         },
         {
             "name": "php-http/multipart-stream-builder",
-            "version": "1.4.2",
+            "version": "1.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-http/multipart-stream-builder.git",
-                "reference": "10086e6de6f53489cca5ecc45b6f468604d3460e"
+                "reference": "d6561408bd1f4d76b25c7af882a07bd8ed13b38d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-http/multipart-stream-builder/zipball/10086e6de6f53489cca5ecc45b6f468604d3460e",
-                "reference": "10086e6de6f53489cca5ecc45b6f468604d3460e",
+                "url": "https://api.github.com/repos/php-http/multipart-stream-builder/zipball/d6561408bd1f4d76b25c7af882a07bd8ed13b38d",
+                "reference": "d6561408bd1f4d76b25c7af882a07bd8ed13b38d",
                 "shasum": ""
             },
             "require": {
-                "php": "^7.1 || ^8.0",
+                "php": "^7.4 || ^8.0",
                 "php-http/discovery": "^1.15",
                 "psr/http-factory-implementation": "^1.0"
             },
@@ -14052,7 +14045,7 @@
                 "nyholm/psr7": "^1.0",
                 "php-http/message": "^1.5",
                 "php-http/message-factory": "^1.0.2",
-                "phpunit/phpunit": "^7.5.15 || ^8.5 || ^9.3"
+                "phpunit/phpunit": "^8.5.50 || ^9.3 || ^10.0 || ^11.0 || ^12.0"
             },
             "type": "library",
             "autoload": {
@@ -14081,9 +14074,9 @@
             ],
             "support": {
                 "issues": "https://github.com/php-http/multipart-stream-builder/issues",
-                "source": "https://github.com/php-http/multipart-stream-builder/tree/1.4.2"
+                "source": "https://github.com/php-http/multipart-stream-builder/tree/1.5.0"
             },
-            "time": "2024-09-04T13:22:54+00:00"
+            "time": "2026-12-27T17:00:06+00:00"
         },
         {
             "name": "php-jsonpointer/php-jsonpointer",
@@ -18315,16 +18308,16 @@
         },
         {
             "name": "square/square",
-            "version": "47.1.0.20261118",
+            "version": "48.0.0.20261216",
             "source": {
                 "type": "git",
                 "url": "https://github.com/square/square-php-sdk.git",
-                "reference": "514e5d1f1d21f974eb2f46fc059e1575100703cb"
+                "reference": "33337c298825bf5cdcfc83b7c1f9ea64163a058d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/square/square-php-sdk/zipball/514e5d1f1d21f974eb2f46fc059e1575100703cb",
-                "reference": "514e5d1f1d21f974eb2f46fc059e1575100703cb",
+                "url": "https://api.github.com/repos/square/square-php-sdk/zipball/33337c298825bf5cdcfc83b7c1f9ea64163a058d",
+                "reference": "33337c298825bf5cdcfc83b7c1f9ea64163a058d",
                 "shasum": ""
             },
             "require": {
@@ -18366,9 +18359,9 @@
             ],
             "support": {
                 "issues": "https://github.com/square/square-php-sdk/issues",
-                "source": "https://github.com/square/square-php-sdk/tree/47.1.0.20261118"
+                "source": "https://github.com/square/square-php-sdk/tree/48.0.0.20261216"
             },
-            "time": "2026-11-18T04:46:26+00:00"
+            "time": "2026-12-14T18:16:11+00:00"
         },
         {
             "name": "stripe/stripe-php",
@@ -27498,5 +27491,5 @@
     "platform-overrides": {
         "php": "8.5"
     },
-    "plugin-api-version": "2.11.0"
+    "plugin-api-version": "2.9.0"
 }
