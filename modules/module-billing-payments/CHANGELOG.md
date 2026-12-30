@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- Allow `liberusoftware/payment-core` 2.x. This module does not call payment-core, so 1.x and 2.x both work.
+
 ## 0.1.0
 
 - Enforce gateway, dispute-reason, and reconciliation-reference invariants in payment lifecycle actions.
