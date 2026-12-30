@@ -113,7 +113,7 @@
         "liberusoftware/module-billing-reporting-api": "^0.1.0",
         "liberusoftware/module-billing-reporting-filament": "^0.1.0",
         "liberusoftware/module-billing-reporting-livewire": "^0.1.0",
-        "liberusoftware/module-billing-subscriptions": "^0.1.0",
+        "liberusoftware/module-billing-subscriptions": "^0.2.0",
         "liberusoftware/module-billing-subscriptions-api": "^0.1.0",
         "liberusoftware/module-billing-subscriptions-filament": "^0.1.0",
         "liberusoftware/module-billing-subscriptions-livewire": "^0.1.0",
