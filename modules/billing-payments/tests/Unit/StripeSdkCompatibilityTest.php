@@ -17,7 +17,7 @@ it('captures and refunds through the updated SDK using the configured Stripe API
     $http->shouldReceive('request')->once()->with('post', 'https://api.stripe.com/v1/payment_intents', Mockery::on($headers), Mockery::on(fn (array $params): bool => $params['amount'] === 1250 && $params['currency'] === 'usd' && $params['payment_method'] === 'pm_test'), false, 'v1', Mockery::any())
         ->andReturn(['{"id":"pi_test","object":"payment_intent","status":"succeeded","amount":1250,"currency":"usd","client_secret":"pi_test_secret"}', 200, []]);
     $http->shouldReceive('request')->once()->with('post', 'https://api.stripe.com/v1/refunds', Mockery::on($headers), Mockery::on(fn (array $params): bool => $params['payment_intent'] === 'pi_test' && $params['amount'] === 500), false, 'v1', Mockery::any())
-        ->andReturn(['{"id":"re_test","object":"refund","amount":500,"currency":"usd"}', 200, []]);
+        ->andReturn(['{"id":"re_test","object":"refund","amount":500,"currency":"usd","status":"succeeded"}', 200, []]);
     ApiRequestor::setHttpClient($http);
 
     try {
