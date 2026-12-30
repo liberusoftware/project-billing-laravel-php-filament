@@ -569,11 +569,11 @@
   },
   "liberusoftware/module-billing-payments": {
     "path": "modules/module-billing-payments",
-    "reference": "eafdadbd3feafbe4a9d865170b5bb5212c613ec9",
+    "reference": "10a95fb0149147d550469395d4522815ccb29bba",
     "repository": "https://github.com/liberusoftware/module-billing-payments",
-    "source_signature": "d15f10750f09e39e479ded89765c96b872513b8beec5ec09171ef8a3456157fb",
-    "source_tree": "39fb2ad815b5696d2fc59b2c6c9d37386269dde1",
-    "version": "0.1.1"
+    "source_signature": "4d8a46e8181a60f70e3e66932b84a24aca0cc434551104dfabb8dc419ccfaeec",
+    "source_tree": "13e1464831a7becd1f624d084651e2f8638511c8",
+    "version": "0.1.2"
   },
   "liberusoftware/module-billing-payments-api": {
     "path": "modules/module-billing-payments-api",
