@@ -8,7 +8,9 @@
     "illuminate/database": "^13.38.0",
     "illuminate/events": "^13.38.0",
     "illuminate/support": "^13.38.0",
-    "liberusoftware/module-manager": "^1.0"
+    "liberusoftware/module-manager": "^1.0",
+    "liberusoftware/payment-contracts": "^1.2",
+    "liberusoftware/payment-core": "^2.1.1"
   },
   "autoload": {
     "psr-4": {
@@ -20,7 +22,7 @@
       "name": "module-billing-subscriptions"
     }
   },
-  "version": "0.1.1",
+  "version": "0.2.0",
   "config": {
     "allow-plugins": {
       "pestphp/pest-plugin": true
