@@ -9,7 +9,7 @@
     "illuminate/routing": "^13.38.0",
     "laravel/sanctum": "^4.3.3",
     "liberusoftware/api-access": "^1.0",
-    "liberusoftware/module-billing-subscriptions": "^0.1",
+    "liberusoftware/module-billing-subscriptions": "^0.1 || ^0.2",
     "liberusoftware/module-manager": "^1.0"
   },
   "autoload": {
@@ -22,7 +22,7 @@
       "name": "module-billing-subscriptions-api"
     }
   },
-  "version": "0.1.1",
+  "version": "0.1.2",
   "config": {
     "allow-plugins": {
       "pestphp/pest-plugin": true

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- Accept `liberusoftware/module-billing-subscriptions` 0.2, which adds renewal charging and the `past_due` status.
+
 ## 0.1.0
 
 - Add subscription collection, activation, pause, renewal, and cancellation endpoints.

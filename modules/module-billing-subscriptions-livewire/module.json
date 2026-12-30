@@ -3,14 +3,14 @@
   "name": "module-billing-subscriptions-livewire",
   "display_name": "Billing Subscriptions Livewire",
   "description": "Livewire 4 adapter for Billing Subscriptions.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "category": "presentation",
   "provider": "Liberu\\Billing\\Subscriptions\\Livewire\\SubscriptionsLivewireServiceProvider",
   "requires": {
     "php": "^8.5",
     "laravel": "^13.0",
     "packages": {
-      "liberusoftware/module-billing-subscriptions": "^0.1",
+      "liberusoftware/module-billing-subscriptions": "^0.1 || ^0.2",
       "liberusoftware/module-manager": "^1.0"
     }
   },

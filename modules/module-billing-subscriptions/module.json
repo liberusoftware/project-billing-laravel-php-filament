@@ -2,15 +2,17 @@
   "$schema": "https://schemas.liberu.dev/module/v1.json",
   "name": "module-billing-subscriptions",
   "display_name": "Billing Subscriptions",
-  "description": "Subscription activation, renewal, trials, configurable periods, changes, pauses, cancellation, expiry, and entitlements.",
-  "version": "0.1.1",
+  "description": "Subscription activation, renewal, trials, configurable periods, changes, pauses, cancellation, expiry, entitlements, and renewal charging with retries and reminders through Payment Core.",
+  "version": "0.2.0",
   "category": "capability",
   "provider": "Liberu\\Billing\\Subscriptions\\SubscriptionsServiceProvider",
   "requires": {
     "php": "^8.5",
     "laravel": "^13.0",
     "packages": {
-      "liberusoftware/module-manager": "^1.0"
+      "liberusoftware/module-manager": "^1.0",
+      "liberusoftware/payment-contracts": "^1.2",
+      "liberusoftware/payment-core": "^2.1.1"
     }
   },
   "suggests": [],
@@ -27,6 +29,9 @@
     "Pause",
     "Cancellation",
     "Expiry",
-    "Entitlements"
+    "Entitlements",
+    "Renewal charging through Payment Core",
+    "Renewal retries and past-due handling",
+    "Renewal reminders"
   ]
 }
